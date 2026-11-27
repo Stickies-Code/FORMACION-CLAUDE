@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Formación Claude · flu–o</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a href="/" class="logo" aria-label="flu–o">flu<span class="pill"></span>o</a>
+  <span class="nav-mid" id="navEmpresa">Formación Claude</span>
+  <a href="/api/logout" class="btn btn-ghost btn-sm">Salir</a>
+</div></header>
+
+<main>
+  <section class="hero"><div class="wrap">
+    <p class="eyebrow reveal">Formación Claude para <b id="empresa">tu empresa</b></p>
+    <h1 class="reveal">Claude, de cero a <em>trabajar por ti.</em></h1>
+    <p class="lead reveal">10 horas en 4 sesiones de 2 h 30 min, con tu ordenador delante y casos reales de empresa. Aquí tienes el temario, el material de cada sesión y los ejercicios.</p>
+    <div class="stats reveal">
+      <div class="stat"><b>10 h</b><span>de formación en directo</span></div>
+      <div class="stat"><b>4</b><span>sesiones de 2 h 30 min</span></div>
+      <div class="stat"><b id="nEj">12</b><span>ejercicios con archivos reales</span></div>
+      <div class="stat"><b>5</b><span>PDFs para consultar siempre</span></div>
+    </div>
+  </div></section>
+
+  <section class="sec" id="progreso"><div class="wrap">
+    <p class="eyebrow reveal">Por dónde vamos</p>
+    <h2 class="reveal" id="progTitulo">Estamos en la sesión 1</h2>
+    <div class="track reveal" id="track"></div>
+    <div class="bar reveal"><i id="barra" style="width:0"></i></div>
+  </div></section>
+
+  <section class="sec" id="temario"><div class="wrap">
+    <p class="eyebrow reveal">Temario</p>
+    <h2 class="reveal">Lo que vamos a ver, sesión a sesión</h2>
+    <div id="sesiones"></div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <p class="eyebrow reveal">Cómo funciona</p>
+    <h2 class="reveal">Tres reglas para sacarle todo el partido</h2>
+    <div class="how">
+      <div class="hw reveal"><div class="k">Antes</div><h3>Descarga el PDF</h3><p>Échale un vistazo al PDF de la sesión y trae tu ordenador con la cuenta de Claude abierta.</p></div>
+      <div class="hw reveal"><div class="k">Durante</div><h3>Tú haces, no miras</h3><p>Más de la mitad de cada sesión es práctica en tu propia cuenta, con ejercicios de empresa reales.</p></div>
+      <div class="hw reveal"><div class="k">Después</div><h3>3 tareas por semana</h3><p>Cada sesión acaba con 3 tareas para aplicar lo aprendido. Las revisamos juntos al empezar la siguiente.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span class="logo" style="font-size:24px">flu<span class="pill"></span>o</span>
+  <span>Formación impartida por <b style="color:#fff" id="formador">Borja Cervera</b> · <a href="mailto:fluoequipos@gmail.com">fluoequipos@gmail.com</a> · <a href="https://heyfluo.es" target="_blank" rel="noopener">heyfluo.es</a></span>
+</div></footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

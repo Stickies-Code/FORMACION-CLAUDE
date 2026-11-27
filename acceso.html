@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Acceso · Formación Claude · flu–o</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main class="login">
+  <section class="login-l">
+    <div class="logo">flu<span class="pill"></span>o</div>
+    <div>
+      <p class="eyebrow"><b>Formación privada</b> · 10 horas · 4 sesiones</p>
+      <h1>Claude, de cero a <em>trabajar por ti.</em></h1>
+      <p class="lead">El temario, los PDFs de cada sesión y los ejercicios de tu formación, en un solo sitio.</p>
+    </div>
+    <p class="help">Formación impartida por Borja Cervera · flu–o</p>
+  </section>
+  <section class="login-r">
+    <form class="card-login" method="post" action="/api/login" autocomplete="on">
+      <h2>Entra en tu formación</h2>
+      <p>Escribe la contraseña que te ha dado tu formador.</p>
+      <div class="err" id="err" role="alert">Esa contraseña no es correcta. Revísala (mayúsculas incluidas) o pídesela a tu formador.</div>
+      <label class="field" for="password">Contraseña</label>
+      <input class="input" id="password" name="password" type="password" required autofocus autocomplete="current-password">
+      <button class="btn btn-green" type="submit" style="width:100%;margin-top:18px">Entrar</button>
+      <p class="help">¿No tienes contraseña? Escribe a <a href="mailto:fluoequipos@gmail.com">fluoequipos@gmail.com</a></p>
+    </form>
+  </section>
+</main>
+<script>if (new URLSearchParams(location.search).get('error')) document.getElementById('err').classList.add('on');</script>
+</body>
+</html>

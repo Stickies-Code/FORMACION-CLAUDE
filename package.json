@@ -1,0 +1,6 @@
+{
+  "name": "formacion-claude-fluo",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node scripts/dev.mjs" }
+}
