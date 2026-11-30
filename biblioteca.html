@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Biblioteca de prompts · Formación Claude · flu–o</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a href="/" class="logo" aria-label="flu–o">flu<span class="pill"></span>o</a>
+  <nav class="nav-links"><a href="/">Temario</a><a href="/biblioteca" class="on">Biblioteca</a></nav>
+  <a href="/api/logout" class="btn btn-ghost btn-sm">Salir</a>
+</div></header>
+
+<main>
+  <section class="hero hero-sm"><div class="wrap">
+    <p class="eyebrow">Biblioteca · <b id="empresa">tu empresa</b></p>
+    <h1>Prompts de <em>nivel profesional</em>, listos para copiar.</h1>
+    <p class="lead">Seleccionados de las colecciones de Anthropic y de los mejores repositorios de prompts, adaptados para una empresa como la tuya. Pégalos en las instrucciones de un Proyecto y ese Proyecto se especializa.</p>
+    <div class="lib-how">
+      <div><b>1</b><span>Elige el prompt de tu área y pulsa <i>Copiar</i>.</span></div>
+      <div><b>2</b><span>En Claude, crea un <i>Proyecto</i> y pégalo en sus instrucciones. Los de tipo <i>Chat</i> van al principio de un chat nuevo.</span></div>
+      <div><b>3</b><span>Cambia lo que va entre <code>[CORCHETES]</code> por los datos de tu empresa. Listo.</span></div>
+    </div>
+  </div></section>
+
+  <section class="sec lib"><div class="wrap">
+    <div class="lib-tools">
+      <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Busca: tesorería, currículums, contrato…" autocomplete="off"></div>
+      <div class="seg" id="tipos"><button data-t="" class="on">Todos</button><button data-t="Proyecto">Proyecto</button><button data-t="Chat">Chat</button></div>
+    </div>
+    <div class="chips" id="deps"></div>
+    <p class="lib-count" id="count"></p>
+    <div class="grid" id="grid"></div>
+  </div></section>
+
+  <section class="sec"><div class="wrap">
+    <p class="eyebrow">Skills · Sesión 3</p>
+    <h2>Skills oficiales para instalar</h2>
+    <p class="lead lib-lead">Una Skill es una receta que Claude sigue siempre igual. Las instalamos juntos en la sesión 3.</p>
+    <div class="grid skills" id="skills"></div>
+  </div></section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <article class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="sheet-head">
+      <div class="meta"><span class="tag g" id="mDep"></span><span class="tag" id="mTipo"></span><span class="tag" id="mLen"></span></div>
+      <h3 id="mTitle"></h3>
+      <p class="res" id="mRes"></p>
+      <div class="uso"><b>Cómo usarlo</b><span id="mUso"></span></div>
+    </div>
+    <div class="code-wrap">
+      <div class="code-bar"><span>Prompt en inglés · Claude responde en español</span><button class="btn btn-green btn-sm" id="copy">Copiar prompt</button></div>
+      <pre id="mPrompt"></pre>
+    </div>
+    <p class="fuente" id="mFuente"></p>
+  </article>
+</div>
+
+<footer class="foot"><div class="wrap">
+  <span class="logo" style="font-size:24px">flu<span class="pill"></span>o</span>
+  <span>Fuentes: Anthropic (knowledge-work-plugins y skills, Apache 2.0), aj-geddes/useful-ai-prompts (MIT) y prompts.chat (CC0). Adaptados por flu–o.</span>
+</div></footer>
+<script type="module" src="/biblioteca.js"></script>
+</body>
+</html>

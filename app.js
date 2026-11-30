@@ -12,7 +12,6 @@ function fecha(iso) {
 function render(me) {
   const actual = Math.min(Math.max(me.sesionActual || 1, 1), CURSO.sesiones.length);
   $('#empresa').textContent = me.empresa;
-  $('#navEmpresa').textContent = `Formación Claude · ${me.empresa}`;
   $('#formador').textContent = me.formador;
   document.title = `Formación Claude · ${me.empresa} · flu–o`;
   $('#nEj').textContent = CURSO.sesiones.reduce((a, s) => a + s.nEjercicios, 0);
