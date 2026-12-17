@@ -29,10 +29,10 @@ function render(me) {
   $('#sesiones').innerHTML = CURSO.sesiones.map((x) => {
     const abierta = x.n <= actual;
     const cls = x.n === actual ? 'now' : abierta ? 'open' : '';
-    const pdf = x.pdf && abierta
+    const pdf = x.pdf
       ? `<a class="btn btn-green" href="${x.pdf}" download>${ICON_DL} Descargar PDF</a>`
-      : `<span class="btn" aria-disabled="true">PDF disponible antes de la sesión</span>`;
-    const ej = x.ejercicios && abierta ? `<a class="btn btn-ghost" href="${x.ejercicios}" download>${ICON_DL} Ejercicios (${x.nEjercicios})</a>` : '';
+      : `<span class="btn" aria-disabled="true">PDF en preparación</span>`;
+    const ej = x.ejercicios ? `<a class="btn btn-ghost" href="${x.ejercicios}" download>${ICON_DL} Ejercicios (${x.nEjercicios})</a>` : '';
     return `<article class="ses ${cls} reveal"><div class="no">0${x.n}</div><div>
       <h3>${esc(x.titulo)}</h3>
       <div class="meta"><span class="tag ${x.n === actual ? 'g' : ''}">${x.n < actual ? 'Hecha' : x.n === actual ? 'Sesión actual' : 'Próxima'}</span><span class="tag">${x.duracion}</span><span class="tag">${x.nEjercicios} ejercicios</span></div>
@@ -42,7 +42,7 @@ function render(me) {
       <div class="acts">${pdf}${ej}</div></div></article>`;
   }).join('') + `<article class="ses reveal"><div class="no" style="font-size:clamp(48px,6vw,84px)">+</div><div>
       <h3>${esc(CURSO.anexo.titulo)}</h3><div class="meta"><span class="tag">Anexo</span></div><p class="res">${esc(CURSO.anexo.resumen)}</p>
-      <div class="acts">${CURSO.anexo.pdf ? `<a class="btn btn-green" href="${CURSO.anexo.pdf}" download>${ICON_DL} Descargar PDF</a>` : '<span class="btn" aria-disabled="true">Disponible al final de la formación</span>'}</div></div></article>`;
+      <div class="acts">${CURSO.anexo.pdf ? `<a class="btn btn-green" href="${CURSO.anexo.pdf}" download>${ICON_DL} Descargar PDF</a>` : '<span class="btn" aria-disabled="true">PDF en preparación</span>'}</div></div></article>`;
 
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
