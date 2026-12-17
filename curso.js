@@ -15,7 +15,7 @@ export const CURSO = {
       resumen: 'Organiza tu empresa dentro de Claude, saca documentos y análisis listos para usar, encuentra los errores de tus Excel y vigila a la competencia.',
       temas: ['Proyectos y memoria: una carpeta por área', 'Documentos, presentaciones, hojas de cálculo y paneles', 'Analizar datos y detectar errores en Excel', 'Competencia y marketing: precios, webs y opiniones de clientes', 'Ofertas, contratos y documentos de RR. HH.'],
       llevas: 'Un proyecto por área, un Excel revisado y un informe de tu competencia.',
-      pdf: null, ejercicios: '/material/ejercicios-sesion-2.zip', nEjercicios: 4,
+      pdf: '/material/sesion-2-claude-como-mano-derecha.pdf', ejercicios: '/material/ejercicios-sesion-2.zip', nEjercicios: 4,
     },
     {
       n: 3, titulo: 'Conectar, delegar y automatizar', duracion: '2 h 30 min',
